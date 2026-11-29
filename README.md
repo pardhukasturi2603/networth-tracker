@@ -194,3 +194,4 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | [app/static/](app/static/) | UI: plain HTML/CSS/JS, no build step |
 | [app/demo_data.py](app/demo_data.py) | fictional sample portfolio for the demo |
 | [demo/seed_demo.py](demo/seed_demo.py) | resets the demo instance |
+# networth-tracker
